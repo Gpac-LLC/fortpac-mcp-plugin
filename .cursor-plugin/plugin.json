@@ -1,0 +1,14 @@
+{
+  "name": "fortpac",
+  "version": "0.1.0",
+  "description": "Connect to gpac's recruiting platform through the Fortpac MCP server.",
+  "author": {
+    "name": "gpac"
+  },
+  "keywords": [
+    "fortpac",
+    "recruiting",
+    "mcp"
+  ],
+  "logo": "./assets/logo.png"
+}
