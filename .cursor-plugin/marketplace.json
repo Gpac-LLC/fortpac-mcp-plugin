@@ -1,23 +1,18 @@
 {
-  "name": "cursor-plugin-starters",
+  "name": "fortpac-mcp-plugin",
   "owner": {
-    "name": "Your Org",
-    "email": "plugins@example.com"
+    "name": "gpac",
+    "email": "dev@gogpac.com"
   },
   "metadata": {
-    "description": "Starter marketplace template for Cursor plugins",
+    "description": "Fortpac MCP Server",
     "version": "0.1.0"
   },
   "plugins": [
     {
-      "name": "starter-simple",
-      "source": "./plugins/starter-simple",
-      "description": "Minimal plugin with rules and skills only"
-    },
-    {
-      "name": "starter-advanced",
-      "source": "./plugins/starter-advanced",
-      "description": "Full-featured plugin with rules, skills, agents, commands, hooks, and MCP"
+      "name": "fortpac",
+      "source": "./plugins/fortpac",
+      "description": "Fortpac connects LLMs to gpac's recruiting platform, enabling recruiters to search candidates, companies, and job orders; access recruiting records; track activities and placements; and manage recruiting workflows using natural language."
     }
   ]
 }
