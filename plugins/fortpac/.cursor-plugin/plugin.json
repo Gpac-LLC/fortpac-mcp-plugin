@@ -6,5 +6,6 @@
   "author": {
     "name": "gpac"
   },
-  "keywords": ["fortpac", "recruiting", "mcp"]
+  "keywords": ["fortpac", "recruiting", "mcp"],
+  "logo": "./assets/logo.png"
 }
